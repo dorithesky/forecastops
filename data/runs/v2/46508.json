@@ -1,11 +1,11 @@
 {
- "run_id": "29217ae90318",
+ "run_id": "0e0f52498346",
  "config": "v2",
  "conversation_id": "conv-v2-46508",
  "post_id": 46508,
  "title": "Will the National People's Power (NPP) win a majority of seats in the next Sri Lankan parliamentary election?",
  "probability": 0.75,
- "rationale": "The NPP recently secured a supermajority of 159 seats in the November 2024 election, demonstrating significant public support. Given this strong mandate and the current political climate, it is highly probable they will retain at least a simple majority of 113 seats in the next parliamentary election.",
+ "rationale": "The NPP recently secured a supermajority of 159 seats in the November 2024 election, demonstrating strong public support. While political conditions can change before the next election in 2029, the party's current dominance and the scale of their recent victory make it highly probable they will retain at least a simple majority of 113 seats.",
  "evidence": [],
  "tool_events": [
   {
@@ -16,7 +16,7 @@
    "tool": "search_market_odds",
    "prob": null,
    "status": "rejected_mismatch",
-   "confidence": 0.439,
+   "confidence": 0.44,
    "best_match": 0.0,
    "n_sources": 0,
    "gate": "low_confidence",
@@ -25,7 +25,7 @@
     {
      "provider": "polymarket",
      "market_question": "Will People's Alliance win the most seats in the next Fijian parliamentary election?",
-     "probability": 0.76,
+     "probability": 0.755,
      "match_score": 0.464,
      "verdict": "The questions concern different political parties and different countries (Sri Lanka vs. Fiji).",
      "rejected_because": "The questions concern different political parties and different countries (Sri Lanka vs. Fiji)."
@@ -36,19 +36,19 @@
   }
  ],
  "usage": {
-  "input": 4820,
-  "output": 392,
-  "total": 5212,
+  "input": 4827,
+  "output": 413,
+  "total": 5240,
   "thoughts": 0,
   "cached": 0
  },
- "cost_usd": 0.000639,
- "latency_s": 44.26,
+ "cost_usd": 0.000648,
+ "latency_s": 31.06,
  "turns": 4,
  "chat_calls": 4,
  "violations": [],
  "repaired": false,
  "grounded": false,
  "model": "gemini-3.1-flash-lite",
- "finished_at": "2026-12-10T15:41:20"
+ "finished_at": "2026-12-10T16:39:00"
 }

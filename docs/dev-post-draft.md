@@ -106,12 +106,12 @@ prediction market existed at all — 48 fully traced runs:
 |---|---|---|---|---|---|---|
 | blind (no market tool) | 16 | 1,474 | $0.00021 | 13.5 s | 20.5 s | — |
 | **v1** number-only tool | 16 | 2,874 | $0.00034 | 21.5 s | 46.8 s | **16/16** |
-| **v2** verified evidence | 16 | 4,036 | $0.00048 | 34.6 s | 97.8 s | 11/16 |
+| **v2** verified evidence | 16 | 4,034 | $0.00048 | 32.9 s | 137.2 s | 11/16 |
 
 Two things stand out before any bug talk. v1 anchored on a market in **every single run** — the
-agent was never without a number to lean on. And the p95 latency is not model latency: 33 chat
-spans in the batch carry at least one retry (`gen_ai.request.retry.count`), and the slowest span
-in the demo is 107 s for a call that spent most of it in rate-limit backoff. A latency dashboard
+agent was never without a number to lean on. And the p95 latency is not model latency: 35 chat
+spans in the batch carry at least one retry (`gen_ai.request.retry.count`), and the slowest of
+them is 106.9 s for a single call that spent most of it in rate-limit backoff. A latency dashboard
 that folds retries into the model span measures my quota, not my agent.
 
 ### 2. What went wrong
@@ -206,11 +206,11 @@ Result on the same 16 questions:
 | runs anchored on an unverified market | 16/16 | **0/16** |
 | unsupported market numbers in rationales | 0 | 0 |
 | mean distance from the no-evidence baseline | 29.2 pts | **19.3 pts** |
-| tokens/run · cost/run | 2,874 · $0.00034 | 4,036 · $0.00048 |
+| tokens/run · cost/run | 2,874 · $0.00034 | 4,034 · $0.00048 |
 
 **[screenshot 04 — conv-v2-45230 MarketVerifier rejection]**
 
-On the Oman question, v2 rejected all six candidates and forecast **0.02** with no market
+On the Oman question, v2 rejected all six candidates and forecast **0.05** with no market
 citation, against a no-evidence estimate of 0.05 and v1's 0.52. Same model, same question, same
 tools — only the contract changed.
 
@@ -239,7 +239,7 @@ agent had no errors and its JSON was valid every time. The failure lived in a sp
 not have caught with HTTP status codes, retries or final-answer grading: every individual call
 succeeded and the answer was still built on someone else's question.
 
-**Wasted tokens.** v2 costs 40% more tokens per forecast (2,874 → 4,036) and 60% more wall time,
+**Wasted tokens.** v2 costs 40% more tokens per forecast (2,874 → 4,034) and 60% more wall time,
 all of it verification. The honest framing is cost per *grounded* forecast: 5,382 tokens per
 verified anchor versus a number that looked 40% cheaper and was wrong on 7 of 16 questions. The
 42 s and 107 s spans in the traces are the same lesson from the other side — they are free-tier
