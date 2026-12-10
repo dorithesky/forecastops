@@ -1,0 +1,35 @@
+{
+ "run_id": "f2ddd6b99854",
+ "config": "blind",
+ "conversation_id": "conv-blind-45596",
+ "post_id": 45596,
+ "title": "Will Reiner Fuellmich's Nuremberg 2.0 become a reality before 2050?",
+ "probability": 0.01,
+ "rationale": "The probability of this event occurring is extremely low. Reiner Fuellmich is currently incarcerated following a conviction for embezzlement, and the legal and political barriers to initiating a formal international tribunal or state-sanctioned criminal proceedings against global leaders for COVID-19 policies are insurmountable. Given his current legal status and the lack of institutional support for his \"Nuremberg 2.0\" project, it is highly improbable that he will successfully lead such a prosecution before 2050.",
+ "evidence": [
+  "The resolution criteria require formal criminal proceedings initiated by Fuellmich or his entity against COVID-19 pandemic response figures.",
+  "Fuellmich was convicted of embezzlement in 2025 and remains incarcerated, significantly undermining his ability to lead such an initiative."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1225,
+  "output": 205,
+  "total": 1430,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000204,
+ "latency_s": 18.35,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:12:58"
+}

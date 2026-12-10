@@ -1,0 +1,72 @@
+{
+ "run_id": "fa08e70bddfc",
+ "config": "v2",
+ "conversation_id": "conv-v2-46550",
+ "post_id": 46550,
+ "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+ "probability": 0.234,
+ "rationale": "The National Popular Vote Interstate Compact currently holds 222 electoral votes. To reach the 270 threshold required for the 2028 election, additional states must join, and the compact must survive anticipated legal challenges. Prediction markets currently estimate the probability of the compact being in effect for the 2028 election at approximately 23.4%.",
+ "evidence": [
+  "manifold: 0.2336",
+  "polymarket: 0.235"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.2343,
+   "status": "ok",
+   "confidence": 0.739,
+   "best_match": 0.764,
+   "n_sources": 2,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will the National Popular Vote Interstate Compact be in effect for the 2028 presidential election?",
+     "probability": 0.2336,
+     "match_score": 0.764,
+     "verdict": "Both questions ask if the NPVIC will be in effect for the 2028 US presidential election."
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "National Popular Vote Compact implemented before the 2028 election?",
+     "probability": 0.235,
+     "match_score": 0.573,
+     "verdict": "Both ask if the NPVIC will be in effect for the 2028 US presidential election."
+    }
+   ],
+   "rejected": [
+    {
+     "provider": "kalshi",
+     "market_question": "Will Arizona join the National Popular Vote Compact before the 2028 election?",
+     "probability": 0.74,
+     "match_score": 0.55,
+     "verdict": "One asks about the compact's overall activation, the other about a single state's membership.",
+     "rejected_because": "One asks about the compact's overall activation, the other about a single state's membership."
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?"
+  }
+ ],
+ "usage": {
+  "input": 3558,
+  "output": 185,
+  "total": 3743,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.00043,
+ "latency_s": 60.1,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:40:36"
+}

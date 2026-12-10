@@ -1,0 +1,54 @@
+{
+ "run_id": "4ff2e297d240",
+ "config": "v2",
+ "conversation_id": "conv-v2-46720",
+ "post_id": 46720,
+ "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+ "probability": 0.35,
+ "rationale": "The current record of $360,091,572 is extremely high, making it a difficult target even for a major franchise film. While Avengers: Doomsday is expected to be a massive success, breaking the all-time record is statistically rare and requires exceptional circumstances. No market covers this specific question.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "rejected_mismatch",
+   "confidence": 0.527,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "ok",
+   "sources": [],
+   "rejected": [
+    {
+     "provider": "polymarket",
+     "market_question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+     "probability": 0.95,
+     "match_score": 0.505,
+     "verdict": "one question is about an all-time record, the other is year-scoped",
+     "rejected_because": "one question is about an all-time record, the other is year-scoped"
+    }
+   ],
+   "shown_to_model": false,
+   "question_arg": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?"
+  }
+ ],
+ "usage": {
+  "input": 4588,
+  "output": 380,
+  "total": 4968,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000611,
+ "latency_s": 31.34,
+ "turns": 4,
+ "chat_calls": 4,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:38:37"
+}

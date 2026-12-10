@@ -1,0 +1,35 @@
+{
+ "run_id": "c806c888ca04",
+ "config": "blind",
+ "conversation_id": "conv-blind-46464",
+ "post_id": 46464,
+ "title": "Will Ukraine have de facto control of Dobropillia, Donetsk on December 31, 2026?",
+ "probability": 0.25,
+ "rationale": "The situation in Dobropillia is critical, with Russian forces actively pushing toward the town and having already isolated it from ground transport. Given the intense pressure, the 6-to-1 numerical advantage reported, and the strategic importance placed on the town by Russian forces, it is highly probable that Ukraine will lose control of the administrative center by the end of 2026. A 25% probability for 'Yes' reflects the possibility of a successful Ukrainian defensive stand or a stalling of the Russian offensive.",
+ "evidence": [
+  "ISW reports from November 2026 indicate Russian forces are within 5km of Dobropillia and are prioritizing its capture.",
+  "The town is described as isolated and under heavy pressure from Russian infantry and drone forces."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1854,
+  "output": 206,
+  "total": 2060,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000268,
+ "latency_s": 14.58,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:50:50"
+}

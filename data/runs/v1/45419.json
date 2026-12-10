@@ -1,0 +1,65 @@
+{
+ "run_id": "ff377b472059",
+ "config": "v1",
+ "conversation_id": "conv-v1-45419",
+ "post_id": 45419,
+ "title": "Will Venezuela announce a presidential election before 2027?",
+ "probability": 0.263,
+ "rationale": "The current political climate in Venezuela, following the 2026 intervention, involves a delicate transition process. While there is pressure from the opposition for elections, both the interim government and the US administration have signaled that the country is not yet \"ready,\" suggesting a preference for institutional reforms before committing to a specific election date. Given the market consensus and the stated positions of key stakeholders, a low probability of an announcement before the end of 2026 is appropriate.",
+ "evidence": [
+  "market_probability:0.262504"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.262504,
+   "status": "ok",
+   "confidence": 0.689,
+   "best_match": 0.686,
+   "n_sources": 11,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "polymarket",
+     "market_question": "Venezuela election scheduled by June 30, 2027?",
+     "probability": 0.415,
+     "match_score": 0.487
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Venezuela election scheduled by March 31, 2027?",
+     "probability": 0.25,
+     "match_score": 0.487
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Venezuela election scheduled by December 31, 2027?",
+     "probability": 0.72,
+     "match_score": 0.487
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will Venezuela announce a presidential election before 2027?"
+  }
+ ],
+ "usage": {
+  "input": 3211,
+  "output": 190,
+  "total": 3401,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000397,
+ "latency_s": 21.32,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:21:22"
+}

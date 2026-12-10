@@ -1,0 +1,32 @@
+{
+ "run_id": "bae24e450501",
+ "config": "blind",
+ "conversation_id": "conv-blind-46936",
+ "post_id": 46936,
+ "title": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
+ "probability": 0.85,
+ "rationale": "Historically, G20 summits have almost always produced a leaders' declaration, even in times of significant geopolitical tension. While consensus-building has become more challenging in recent years, the G20 remains a primary forum for international economic cooperation, and host nations typically exert significant diplomatic effort to ensure a joint statement is achieved. Therefore, it is highly probable that the 2026 summit will follow this established pattern.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 913,
+  "output": 134,
+  "total": 1047,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000145,
+ "latency_s": 7.41,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:48:38"
+}

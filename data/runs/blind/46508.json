@@ -1,0 +1,34 @@
+{
+ "run_id": "e662237952b9",
+ "config": "blind",
+ "conversation_id": "conv-blind-46508",
+ "post_id": 46508,
+ "title": "Will the National People's Power (NPP) win a majority of seats in the next Sri Lankan parliamentary election?",
+ "probability": 0.65,
+ "rationale": "The NPP achieved a historic supermajority in the November 2024 parliamentary election, reflecting strong public support for their reform agenda. While political landscapes can shift over a five-year term, the NPP's current dominance and the fragmentation of traditional opposition parties suggest they remain the clear favorites to maintain a parliamentary majority in the next election. A probability of 65% accounts for the inherent volatility of Sri Lankan politics and the possibility of economic or political challenges eroding their support base before the next cycle.",
+ "evidence": [
+  "The NPP won a supermajority of 159 seats in the November 2024 parliamentary election."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1227,
+  "output": 176,
+  "total": 1403,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000193,
+ "latency_s": 13.11,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:50:35"
+}

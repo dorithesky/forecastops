@@ -1,0 +1,45 @@
+{
+ "run_id": "a81618eab86a",
+ "config": "v2",
+ "conversation_id": "conv-v2-46932",
+ "post_id": 46932,
+ "title": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+ "probability": 0.15,
+ "rationale": "Tesla has a history of aggressive timelines for new vehicle production, and the Cybercab's lack of traditional controls (steering wheel, pedals) presents significant regulatory and technical hurdles for retail delivery. While Elon Musk has expressed optimism about meeting the 2027 deadline, the complexity of achieving full autonomy for a consumer-owned vehicle in diverse environments makes a retail delivery within this timeframe highly ambitious. Given the current status of Tesla's FSD technology and the regulatory landscape, a 15% probability reflects the significant risk of delays.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "no_market",
+   "confidence": 0.0,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "no_match",
+   "sources": [],
+   "rejected": [],
+   "shown_to_model": false,
+   "question_arg": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?"
+  }
+ ],
+ "usage": {
+  "input": 3343,
+  "output": 198,
+  "total": 3541,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000414,
+ "latency_s": 43.89,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:34:20"
+}

@@ -1,0 +1,34 @@
+{
+ "run_id": "ac7126394420",
+ "config": "blind",
+ "conversation_id": "conv-blind-46453",
+ "post_id": 46453,
+ "title": "Will the US federal government enter a shutdown before February 1, 2027?",
+ "probability": 0.45,
+ "rationale": "The current political environment is highly polarized, with a significant gap between the administration's spending priorities and the incoming Democratic-controlled Congress. While there is a strong desire from leadership to avoid a shutdown, the history of multiple funding lapses during this term and the threat of vetoes create a substantial risk of a standoff. Given the short window until February 1, 2027, and the complexity of finalizing FY2027 appropriations, a shutdown remains a plausible outcome.",
+ "evidence": [
+  "https://www.metaculus.com/questions/46453/"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1585,
+  "output": 167,
+  "total": 1752,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000225,
+ "latency_s": 12.71,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:51:26"
+}

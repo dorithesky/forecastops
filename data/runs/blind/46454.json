@@ -1,0 +1,34 @@
+{
+ "run_id": "1cfccbb98a1d",
+ "config": "blind",
+ "conversation_id": "conv-blind-46454",
+ "post_id": 46454,
+ "title": "Will the US House of Representatives impeach Pete Hegseth before January 3, 2029?",
+ "probability": 0.75,
+ "rationale": "The question describes a specific political environment where the House majority (Democrats) is actively coalescing around the impeachment of Defense Secretary Pete Hegseth. Given the recent precedent of the House impeaching a Cabinet secretary (Alejandro Mayorkas in 2024), the threshold for such an action has been lowered, making an impeachment vote highly plausible in this context. A 75% probability reflects the strong political momentum described in the prompt, while leaving room for potential shifts in strategy or political circumstances before the 2029 deadline.",
+ "evidence": [
+  "The description states that Democrats hold the House majority and are coalescing around impeaching Defense Secretary Pete Hegseth for unauthorized military operations."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1290,
+  "output": 190,
+  "total": 1480,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000205,
+ "latency_s": 12.69,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:51:13"
+}

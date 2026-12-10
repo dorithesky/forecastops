@@ -1,0 +1,65 @@
+{
+ "run_id": "be00744638e9",
+ "config": "v1",
+ "conversation_id": "conv-v1-46508",
+ "post_id": 46508,
+ "title": "Will the National People's Power (NPP) win a majority of seats in the next Sri Lankan parliamentary election?",
+ "probability": 0.338,
+ "rationale": "The NPP recently secured a historic supermajority in the November 2024 parliamentary election, winning 159 out of 225 seats. While this demonstrates significant current support, political landscapes can shift over a five-year term, and maintaining a parliamentary majority is historically difficult in Sri Lanka's proportional representation system. The current market probability reflects the uncertainty of sustaining such a mandate until the next election, which is expected by 2029.",
+ "evidence": [
+  "Market probability: 0.337767"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.337767,
+   "status": "ok",
+   "confidence": 0.439,
+   "best_match": 0.464,
+   "n_sources": 3,
+   "gate": "low_confidence",
+   "sources": [
+    {
+     "provider": "polymarket",
+     "market_question": "Will People's Alliance win the most seats in the next Fijian parliamentary election?",
+     "probability": 0.755,
+     "match_score": 0.464
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Will People First Party win the most seats in the next Fijian parliamentary election?",
+     "probability": 0.089,
+     "match_score": 0.45
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Will National Federation Party win the most seats in the next Fijian parliamentary election?",
+     "probability": 0.0685,
+     "match_score": 0.45
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will the National People's Power (NPP) win a majority of seats in the next Sri Lankan parliamentary election?"
+  }
+ ],
+ "usage": {
+  "input": 2613,
+  "output": 200,
+  "total": 2813,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000341,
+ "latency_s": 44.57,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:25:12"
+}

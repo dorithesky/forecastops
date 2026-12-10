@@ -1,0 +1,34 @@
+{
+ "run_id": "8530a1335679",
+ "config": "blind",
+ "conversation_id": "conv-blind-45813",
+ "post_id": 45813,
+ "title": "Will Metaculus exist in 2050?",
+ "probability": 0.65,
+ "rationale": "Metaculus has established itself as a leading platform in the forecasting community, and its mission remains highly relevant as AI and decision-making tools evolve. While the 25-year horizon introduces significant uncertainty regarding corporate longevity and technological shifts, the platform's brand equity and the growing importance of calibrated forecasting suggest a strong likelihood of continued operation, either independently or through acquisition. A 65% probability reflects confidence in its survival while accounting for the inherent risks of long-term business continuity.",
+ "evidence": [
+  "Metaculus post 45813 description and resolution criteria"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1082,
+  "output": 165,
+  "total": 1247,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_s": 20.54,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:13:20"
+}

@@ -1,0 +1,34 @@
+{
+ "run_id": "6585f2c0fe0a",
+ "config": "blind",
+ "conversation_id": "conv-blind-45851",
+ "post_id": 45851,
+ "title": "Will Russia disable global technology infrastructure including AI before 2050?",
+ "probability": 0.05,
+ "rationale": "The resolution criteria for this question are extremely high, requiring either a massive, sustained global internet outage affecting 50% of the population or the simultaneous incapacitation of five out of six major global AI developers for 30 days. While Russia has demonstrated intent to target critical infrastructure, executing an attack of this magnitude would likely trigger a direct, catastrophic military conflict with NATO, which Russia is incentivized to avoid. Given the extreme threshold for resolution and the high likelihood of global escalation following such an act, the probability of this occurring before 2050 remains low.",
+ "evidence": [
+  "Metaculus post 45851 description and resolution criteria"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1269,
+  "output": 181,
+  "total": 1450,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000199,
+ "latency_s": 14.79,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:13:35"
+}

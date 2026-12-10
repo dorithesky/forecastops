@@ -1,0 +1,34 @@
+{
+ "run_id": "bd7ba5949c5a",
+ "config": "blind",
+ "conversation_id": "conv-blind-46440",
+ "post_id": 46440,
+ "title": "Will the European Commission publicly confirm that, before 2028, it has started an evaluation of a general-purpose AI model under Article 92 of the AI Act?",
+ "probability": 0.9,
+ "rationale": "The European Commission has already begun using its enforcement powers and has invested in the necessary technical infrastructure to conduct evaluations. Given the political pressure to ensure AI safety, it is highly likely that the AI Office will initiate at least one formal Article 92 evaluation or request for model access to demonstrate its regulatory authority and address potential systemic risks before 2028.",
+ "evidence": [
+  "46440"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 3715,
+  "output": 501,
+  "total": 4216,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000572,
+ "latency_s": 26.61,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:52:23"
+}

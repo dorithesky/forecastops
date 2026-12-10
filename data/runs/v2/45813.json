@@ -1,0 +1,55 @@
+{
+ "run_id": "541ddf6d105a",
+ "config": "v2",
+ "conversation_id": "conv-v2-45813",
+ "post_id": 45813,
+ "title": "Will Metaculus exist in 2050?",
+ "probability": 0.56,
+ "rationale": "The question asks whether the Metaculus platform will still be operational in 2050. Prediction markets currently estimate this probability at approximately 0.56. Given the long time horizon, there is significant uncertainty regarding the future of the platform, but the current market consensus reflects a slightly better-than-even chance of continued existence.",
+ "evidence": [
+  "Manifold market probability: 0.5596"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.5596,
+   "status": "ok",
+   "confidence": 0.731,
+   "best_match": 1.0,
+   "n_sources": 1,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will Metaculus exist in 2050?",
+     "probability": 0.5596,
+     "match_score": 1.0,
+     "verdict": "Both questions ask the exact same binary question about the same entity and date."
+    }
+   ],
+   "rejected": [],
+   "shown_to_model": true,
+   "question_arg": "Will Metaculus exist in 2050?"
+  }
+ ],
+ "usage": {
+  "input": 2847,
+  "output": 162,
+  "total": 3009,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.00035,
+ "latency_s": 25.63,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:05:16"
+}

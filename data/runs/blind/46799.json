@@ -1,0 +1,34 @@
+{
+ "run_id": "777ae3e60e5d",
+ "config": "blind",
+ "conversation_id": "conv-blind-46799",
+ "post_id": 46799,
+ "title": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+ "probability": 0.75,
+ "rationale": "Gadi Eisenkot has been formally tasked with forming a government and is actively negotiating coalition deals with a mandate from 67 representatives. Given that he has until early December (with a potential extension) to finalize this, and he already holds a majority of support, it is highly probable he will successfully form a government and be serving as Prime Minister by the end of 2026. The 25% uncertainty accounts for the inherent volatility of Israeli coalition politics, where last-minute collapses are possible.",
+ "evidence": [
+  "The description states that Gadi Eisenkot was tasked with forming a government on November 8, 2026, and has been making progress on coalition deals."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1362,
+  "output": 189,
+  "total": 1551,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000212,
+ "latency_s": 12.47,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:49:05"
+}

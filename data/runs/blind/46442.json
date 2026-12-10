@@ -1,0 +1,34 @@
+{
+ "run_id": "48a76e26e4a5",
+ "config": "blind",
+ "conversation_id": "conv-blind-46442",
+ "post_id": 46442,
+ "title": "Will Vladimir Putin visit the United States in December 2026?",
+ "probability": 0.65,
+ "rationale": "The question relies on a specific report that Vladimir Putin will attend the G20 summit in Miami in December 2026. While diplomatic tensions and security concerns make such a visit highly complex and uncertain, the existence of this specific report provides a concrete basis for a significant probability. I am discounting the probability slightly from a higher value due to the inherent volatility of international relations and the possibility of last-minute changes or cancellations.",
+ "evidence": [
+  "Metaculus post 46442 description citing News24 report on G20 summit in Miami, Florida, December 14-15, 2026."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1221,
+  "output": 178,
+  "total": 1399,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000193,
+ "latency_s": 12.3,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:51:56"
+}

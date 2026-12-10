@@ -1,0 +1,35 @@
+{
+ "run_id": "a570ebff591c",
+ "config": "blind",
+ "conversation_id": "conv-blind-46720",
+ "post_id": 46720,
+ "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+ "probability": 0.45,
+ "rationale": "While Avengers: Doomsday is highly anticipated and has strong pre-sales, breaking the record set by Spider-Man: Brand New Day (which itself recently set a very high bar) is a significant challenge. The $360 million threshold is extremely high, and while the film has the potential to reach it, it is not guaranteed. A 45% probability reflects the high likelihood of a massive opening while acknowledging the difficulty of surpassing the current record-holder.",
+ "evidence": [
+  "The current record is $360,091,572, set by Spider-Man: Brand New Day in July 2026.",
+  "Avengers: Doomsday is a major Marvel release with significant pre-release hype and $50 million in pre-sales three months out."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1153,
+  "output": 212,
+  "total": 1365,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.0002,
+ "latency_s": 11.01,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:49:43"
+}

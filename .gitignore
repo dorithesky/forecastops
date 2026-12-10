@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/trace_mirror.jsonl
+data/probe.json
+frame_*.png

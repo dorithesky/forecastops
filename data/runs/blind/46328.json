@@ -1,0 +1,34 @@
+{
+ "run_id": "239598a453e8",
+ "config": "blind",
+ "conversation_id": "conv-blind-46328",
+ "post_id": 46328,
+ "title": "Will a Préfecture de Police curfew be in effect anywhere in Paris on the night of New Year's Eve 2026?",
+ "probability": 0.35,
+ "rationale": "While the 2026 riots and the precedent of New Year's Eve unrest in Paris create a heightened risk environment, a full curfew is a significant measure that authorities typically reserve for extreme circumstances. Given that the situation may stabilize by the end of the year, a 35% probability reflects the possibility that authorities will deem a curfew necessary as a precautionary measure to prevent a recurrence of the October 2026 riots.",
+ "evidence": [
+  "Metaculus question 46328 description regarding 2026 riots and curfews."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1259,
+  "output": 163,
+  "total": 1422,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_s": 10.07,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:52:34"
+}

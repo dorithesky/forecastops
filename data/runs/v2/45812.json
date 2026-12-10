@@ -1,0 +1,55 @@
+{
+ "run_id": "5aef71a41919",
+ "config": "v2",
+ "conversation_id": "conv-v2-45812",
+ "post_id": 45812,
+ "title": "Will ChatGPT-type chatbots disappear before 2100?",
+ "probability": 0.348,
+ "rationale": "The question asks whether ChatGPT-type chatbots will cease to be offered by top technology companies before 2100. While interface paradigms are likely to evolve significantly over the next 75+ years, the conversational chatbot format has proven highly versatile and useful, suggesting it may persist as a standard interaction mode alongside newer technologies. The current market probability of 0.348 reflects a reasonable assessment that these interfaces will likely remain a staple of human-computer interaction throughout the century.",
+ "evidence": [
+  "Manifold market: 0.3481"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.3481,
+   "status": "ok",
+   "confidence": 0.626,
+   "best_match": 0.625,
+   "n_sources": 1,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will Chatgpt-type chatbots become extinct before 2100?",
+     "probability": 0.3481,
+     "match_score": 0.625,
+     "verdict": "Both questions ask if ChatGPT-type chatbots will cease to exist before the year 2100."
+    }
+   ],
+   "rejected": [],
+   "shown_to_model": true,
+   "question_arg": "Will ChatGPT-type chatbots disappear before 2100?"
+  }
+ ],
+ "usage": {
+  "input": 2800,
+  "output": 191,
+  "total": 2991,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000356,
+ "latency_s": 24.04,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:09:01"
+}

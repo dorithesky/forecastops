@@ -1,0 +1,47 @@
+{
+ "run_id": "a8bb8a104245",
+ "config": "v2",
+ "conversation_id": "conv-v2-46440",
+ "post_id": 46440,
+ "title": "Will the European Commission publicly confirm that, before 2028, it has started an evaluation of a general-purpose AI model under Article 92 of the AI Act?",
+ "probability": 0.75,
+ "rationale": "The Commission has already begun using its enforcement powers under the AI Act and has allocated significant resources for technical evaluation capabilities. Given the high-profile nature of AI safety and the Commission's mandate to oversee systemic risks, it is highly probable that they will initiate a formal Article 92 evaluation or request for model access before the 2028 deadline.",
+ "evidence": [
+  "No market covers this question."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "no_market",
+   "confidence": 0.0,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "no_match",
+   "sources": [],
+   "rejected": [],
+   "shown_to_model": false,
+   "question_arg": "Will the European Commission publicly confirm that, before 2028, it has started an evaluation of a general-purpose AI model under Article 92 of the AI Act?"
+  }
+ ],
+ "usage": {
+  "input": 6551,
+  "output": 467,
+  "total": 7018,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000842,
+ "latency_s": 54.49,
+ "turns": 4,
+ "chat_calls": 4,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:46:07"
+}

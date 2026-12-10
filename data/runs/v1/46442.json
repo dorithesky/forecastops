@@ -1,0 +1,59 @@
+{
+ "run_id": "6f94fc430c0a",
+ "config": "v1",
+ "conversation_id": "conv-v1-46442",
+ "post_id": 46442,
+ "title": "Will Vladimir Putin visit the United States in December 2026?",
+ "probability": 0.035,
+ "rationale": "The question relies on reports of a potential G20 summit in Miami in December 2026. Given the current geopolitical climate, the ongoing war in Ukraine, and the existence of an International Criminal Court arrest warrant for Vladimir Putin, a visit to the United States remains highly improbable. The market probability reflects this significant diplomatic and security barrier, and I have aligned my forecast with that assessment.",
+ "evidence": [
+  "Market probability: 0.03458"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.03458,
+   "status": "ok",
+   "confidence": 0.67,
+   "best_match": 0.486,
+   "n_sources": 2,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "polymarket",
+     "market_question": "Will Trump meet with Vladimir Putin by December 31, 2026?",
+     "probability": 0.032,
+     "match_score": 0.486
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Will Donald Trump publicly insult Vladimir Putin by December 31, 2026?",
+     "probability": 0.0385,
+     "match_score": 0.452
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will Vladimir Putin visit the United States in December 2026?"
+  }
+ ],
+ "usage": {
+  "input": 2600,
+  "output": 175,
+  "total": 2775,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.00033,
+ "latency_s": 23.14,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:22:30"
+}

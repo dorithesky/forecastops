@@ -1,0 +1,36 @@
+{
+ "run_id": "7443f8a4a2ec",
+ "config": "blind",
+ "conversation_id": "conv-blind-46734",
+ "post_id": 46734,
+ "title": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+ "probability": 0.25,
+ "rationale": "The Dutch coalition government led by Jetten is inherently fragile as a minority government, and the VVD has already demonstrated its willingness to threaten withdrawal over policy disagreements, specifically the November 2026 tax deal. While a collapse was averted, the underlying tensions remain, and the short timeframe remaining until January 1, 2027, makes any further instability highly consequential. However, since the parties recently reached a compromise to avoid a crisis, it is more likely that they will attempt to maintain the status quo through the end of the year rather than trigger a collapse during the holiday period.",
+ "evidence": [
+  "The Jetten cabinet is a minority government formed in February 2026.",
+  "A major tax deal in November 2026 nearly caused the coalition to collapse, but a last-minute agreement was reached.",
+  "The question asks if the VVD will withdraw before January 1, 2027, which is less than two weeks away from the current date in the context of the prompt."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1501,
+  "output": 260,
+  "total": 1761,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_s": 25.93,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:49:31"
+}

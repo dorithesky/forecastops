@@ -1,0 +1,34 @@
+{
+ "run_id": "6e0439a6a845",
+ "config": "blind",
+ "conversation_id": "conv-blind-45812",
+ "post_id": 45812,
+ "title": "Will ChatGPT-type chatbots disappear before 2100?",
+ "probability": 0.15,
+ "rationale": "While conversational interfaces may evolve into more integrated or autonomous forms, the 'chatbot' paradigm is highly useful and likely to persist as a standard interaction mode for decades. Given the 75+ year timeframe, there is a non-zero chance that technology shifts entirely away from turn-based dialogue, but it is more probable that these interfaces remain a staple of human-computer interaction, even if they are not the primary one. A 15% probability reflects the possibility of a radical technological paradigm shift that renders conversational text/voice interfaces obsolete.",
+ "evidence": [
+  "Metaculus post 45812 description and resolution criteria"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1052,
+  "output": 175,
+  "total": 1227,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000175,
+ "latency_s": 7.76,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:14:31"
+}

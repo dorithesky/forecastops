@@ -1,0 +1,45 @@
+{
+ "run_id": "b6cc0f047c4c",
+ "config": "v2",
+ "conversation_id": "conv-v2-46309",
+ "post_id": 46309,
+ "title": "Will the 58th ROK-U.S. Security Consultative Meeting joint communiqué commit to keeping USFK at the \"current level\" or at 28,500 troops?",
+ "probability": 0.4,
+ "rationale": "The 57th SCM communiqué in 2025 omitted the 'current level' language, suggesting a potential shift in diplomatic phrasing. While U.S. law maintains a floor of 28,500 troops, the communiqué itself may continue to use more flexible language regarding force posture. Given this recent precedent, a 'Yes' outcome is less certain than in years where the 'current level' language was standard.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "no_market",
+   "confidence": 0.0,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "no_match",
+   "sources": [],
+   "rejected": [],
+   "shown_to_model": false,
+   "question_arg": "Will the 58th ROK-U.S. Security Consultative Meeting joint communiqué commit to keeping USFK at the \"current level\" or at 28,500 troops?"
+  }
+ ],
+ "usage": {
+  "input": 5613,
+  "output": 600,
+  "total": 6213,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000801,
+ "latency_s": 25.05,
+ "turns": 4,
+ "chat_calls": 4,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:48:20"
+}

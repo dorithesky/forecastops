@@ -1,0 +1,45 @@
+{
+ "run_id": "2addce5bde62",
+ "config": "v2",
+ "conversation_id": "conv-v2-46455",
+ "post_id": 46455,
+ "title": "Will Congress override a veto by President Trump before January 20, 2029?",
+ "probability": 0.45,
+ "rationale": "Historical precedents for two-term presidents facing an opposition-controlled Congress in their final two years show a consistent pattern of vetoes and occasional overrides. With Democrats holding both chambers of Congress starting in January 2027, the political environment is conducive to override attempts, though the two-thirds threshold remains a significant hurdle. Given the historical frequency of overrides in similar \"lame duck\" or divided government scenarios—such as the Bush and Obama administrations—a probability slightly below 50% reflects the difficulty of achieving bipartisan consensus while acknowledging the high likelihood of frequent vetoes.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "no_market",
+   "confidence": 0.0,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "no_match",
+   "sources": [],
+   "rejected": [],
+   "shown_to_model": false,
+   "question_arg": "Will Congress override a veto by President Trump before January 20, 2029?"
+  }
+ ],
+ "usage": {
+  "input": 4035,
+  "output": 203,
+  "total": 4238,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000485,
+ "latency_s": 29.78,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:42:08"
+}

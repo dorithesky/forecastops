@@ -1,0 +1,55 @@
+{
+ "run_id": "73f01f654cd3",
+ "config": "v2",
+ "conversation_id": "conv-v2-45851",
+ "post_id": 45851,
+ "title": "Will Russia disable global technology infrastructure including AI before 2050?",
+ "probability": 0.11,
+ "rationale": "The question requires a very high threshold for resolution, specifically a sustained global internet outage affecting 50% of users for 14 days or the incapacitation of five major AI developers for 30 days. While Russia has demonstrated intent to target critical infrastructure, such a large-scale, successful, and attributed attack would likely trigger a massive geopolitical response, making it a high-risk, low-probability event. I am aligning my forecast with the current market probability of 0.11.",
+ "evidence": [
+  "Manifold market probability: 0.11 (verified_markets)"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.11,
+   "status": "ok",
+   "confidence": 0.706,
+   "best_match": 0.826,
+   "n_sources": 1,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will Russia destroy global technology infrastructure including AI before 2050?",
+     "probability": 0.11,
+     "match_score": 0.826,
+     "verdict": "Disabling and destroying infrastructure in this context are functionally equivalent for resolution purposes."
+    }
+   ],
+   "rejected": [],
+   "shown_to_model": true,
+   "question_arg": "Will Russia disable global technology infrastructure including AI before 2050?"
+  }
+ ],
+ "usage": {
+  "input": 3224,
+  "output": 200,
+  "total": 3424,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000402,
+ "latency_s": 35.46,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:05:52"
+}

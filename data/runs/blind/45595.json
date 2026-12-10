@@ -1,0 +1,36 @@
+{
+ "run_id": "bb80a84d57c2",
+ "config": "blind",
+ "conversation_id": "conv-blind-45595",
+ "post_id": 45595,
+ "title": "Will the AfD control the chancellorship before 2031?",
+ "probability": 0.05,
+ "rationale": "While the AfD has seen significant electoral growth, the 'firewall' (brandmauer) maintained by all other major German political parties remains a formidable barrier to them holding the chancellorship. For the AfD to win, they would need to either secure an outright majority in the Bundestag—which is extremely difficult under Germany's proportional representation system—or force a collapse of the current political consensus, both of which are unlikely before 2031. Given the current political landscape and the institutional hurdles, a 5% probability reflects the possibility of a major, unforeseen political realignment.",
+ "evidence": [
+  "The AfD is currently excluded from government by a 'firewall' (brandmauer) maintained by all other major parties.",
+  "The AfD would need to either win an outright majority in the Bundestag or convince other parties to abandon the firewall to secure the chancellorship.",
+  "The next federal election is scheduled for no later than March 2029, leaving only one major opportunity for a shift in power before the 2031 deadline."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1180,
+  "output": 269,
+  "total": 1449,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000226,
+ "latency_s": 16.55,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:12:40"
+}

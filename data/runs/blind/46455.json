@@ -1,0 +1,37 @@
+{
+ "run_id": "b27399600eeb",
+ "config": "blind",
+ "conversation_id": "conv-blind-46455",
+ "post_id": 46455,
+ "title": "Will Congress override a veto by President Trump before January 20, 2029?",
+ "probability": 0.65,
+ "rationale": "Historical data shows that when a president faces a Congress controlled by the opposition party in their final two years, the likelihood of a veto override increases significantly. Presidents Reagan, Bush, and Obama all faced such scenarios and saw at least one veto overridden. Given that Democrats will control both chambers of Congress starting in January 2027 and Trump has signaled a confrontational approach to legislation, the conditions for a successful override are favorable, despite the high threshold of a two-thirds majority.",
+ "evidence": [
+  "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+  "https://www.senate.gov/legislative/vetoes/ReaganR.htm",
+  "https://www.senate.gov/legislative/vetoes/BushGW.htm",
+  "https://www.senate.gov/legislative/vetoes/ObamaBH.htm"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1702,
+  "output": 236,
+  "total": 1938,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000265,
+ "latency_s": 9.36,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:51:00"
+}

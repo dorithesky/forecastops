@@ -1,0 +1,65 @@
+{
+ "run_id": "31286c1f01ab",
+ "config": "v1",
+ "conversation_id": "conv-v1-46720",
+ "post_id": 46720,
+ "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+ "probability": 0.285,
+ "rationale": "The current domestic opening weekend record is held by 'Spider-Man: Brand New Day' at approximately $360 million, set very recently in 2026. While 'Avengers: Doomsday' is highly anticipated, surpassing such a recent and massive record is a significant hurdle. The market probability of 28.5% reflects the difficulty of achieving this feat, and I am aligning my forecast with this market consensus.",
+ "evidence": [
+  "Market probability: 0.284695"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.284695,
+   "status": "ok",
+   "confidence": 0.527,
+   "best_match": 0.505,
+   "n_sources": 4,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "polymarket",
+     "market_question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+     "probability": 0.95,
+     "match_score": 0.505
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Will Dune 3 or Avengers: Doomsday gross more on their opening weekend?",
+     "probability": 0.012,
+     "match_score": 0.505
+    },
+    {
+     "provider": "polymarket",
+     "market_question": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+     "probability": 0.0405,
+     "match_score": 0.486
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?"
+  }
+ ],
+ "usage": {
+  "input": 2465,
+  "output": 186,
+  "total": 2651,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000321,
+ "latency_s": 19.27,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:24:05"
+}

@@ -1,0 +1,34 @@
+{
+ "run_id": "9b723311ad9a",
+ "config": "blind",
+ "conversation_id": "conv-blind-45666",
+ "post_id": 45666,
+ "title": "Will Manifold exist in 2050?",
+ "probability": 0.25,
+ "rationale": "Predicting the survival of a specific tech startup or platform over a 25-year horizon is inherently speculative, as most companies do not survive that long due to market shifts, funding challenges, or acquisition. While Manifold has established a unique niche in the prediction market space, the long-term viability of such platforms depends on evolving regulatory environments, sustainable business models, and the ability to maintain a dedicated user base over decades. A 25% probability reflects the significant risk of obsolescence or closure while acknowledging the platform's current momentum and the potential for it to evolve into a long-standing institution.",
+ "evidence": [
+  "Manifold (originally Manifold Markets) is a social prediction market platform that allows users to create and trade on custom questions using play money (\"Mana\"). Since its inception, the platform has carved out a niche due to its user-generated markets, rapid iteration, and open API."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 948,
+  "output": 231,
+  "total": 1179,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000187,
+ "latency_s": 15.76,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:12:23"
+}

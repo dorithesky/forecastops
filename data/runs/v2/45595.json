@@ -1,0 +1,55 @@
+{
+ "run_id": "150627d2a123",
+ "config": "v2",
+ "conversation_id": "conv-v2-45595",
+ "post_id": 45595,
+ "title": "Will the AfD control the chancellorship before 2031?",
+ "probability": 0.158,
+ "rationale": "The AfD faces a significant institutional barrier in the form of the 'brandmauer' (firewall), which prevents mainstream parties from forming coalitions with them. Given the current political landscape and the requirement for a parliamentary majority to elect a Chancellor, an AfD-led government remains unlikely before 2031. The market probability of 0.1576 reflects these substantial hurdles.",
+ "evidence": [
+  "Manifold market probability: 0.1576"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.1576,
+   "status": "ok",
+   "confidence": 0.782,
+   "best_match": 1.0,
+   "n_sources": 1,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will the AfD control chancellorship before 2031?",
+     "probability": 0.1576,
+     "match_score": 1.0,
+     "verdict": "Both questions ask the exact same binary outcome over the identical timeframe."
+    }
+   ],
+   "rejected": [],
+   "shown_to_model": true,
+   "question_arg": "Will the AfD control the chancellorship before 2031?"
+  }
+ ],
+ "usage": {
+  "input": 3044,
+  "output": 178,
+  "total": 3222,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000376,
+ "latency_s": 25.67,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:04:23"
+}

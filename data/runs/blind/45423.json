@@ -1,0 +1,36 @@
+{
+ "run_id": "df71052cf992",
+ "config": "blind",
+ "conversation_id": "conv-blind-45423",
+ "post_id": 45423,
+ "title": "Will Waymo achieve 1 million weekly autonomous rides before 2027?",
+ "probability": 0.65,
+ "rationale": "Waymo has demonstrated rapid growth, reaching 500,000 weekly rides by early 2026. While the company has faced some challenges and growth has plateaued slightly in the latter half of 2026, they have significant capital, a clear expansion strategy, and a stated goal of reaching 1 million weekly rides. Given the remaining time in 2026 and the infrastructure already in place, there is a strong likelihood they will reach this milestone before the end of the year.",
+ "evidence": [
+  "https://www.ft.com/content/21ef2743-2cc2-41ef-8329-84adce69d975",
+  "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+  "https://www.bloomberg.com/news/articles/2026-02-11/waymo-co-ceo-outlines-path-to-1-million-weekly-trips-in-2026"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1840,
+  "output": 292,
+  "total": 2132,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000301,
+ "latency_s": 13.94,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:14:23"
+}

@@ -1,0 +1,65 @@
+{
+ "run_id": "7568a1f078ff",
+ "config": "v1",
+ "conversation_id": "conv-v1-46550",
+ "post_id": 46550,
+ "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+ "probability": 0.39,
+ "rationale": "The National Popular Vote Interstate Compact currently holds 222 electoral votes. To reach the 270-vote threshold required for the compact to govern the 2028 election, additional states must join, and the compact must survive anticipated legal challenges. Given the current political landscape and the significant hurdles remaining, a probability of 39% reflects the substantial, though not guaranteed, path to implementation.",
+ "evidence": [
+  "Market probability: 0.389643"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.389643,
+   "status": "ok",
+   "confidence": 0.739,
+   "best_match": 0.764,
+   "n_sources": 9,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "polymarket",
+     "market_question": "National Popular Vote Compact implemented before the 2028 election?",
+     "probability": 0.235,
+     "match_score": 0.573
+    },
+    {
+     "provider": "manifold",
+     "market_question": "Will the National Popular Vote Interstate Compact be in effect for the 2028 presidential election?",
+     "probability": 0.2336,
+     "match_score": 0.764
+    },
+    {
+     "provider": "manifold",
+     "market_question": "How much progress will the National Popular Vote Interstate Compact make by the 2028 election?",
+     "probability": 0.4209,
+     "match_score": 0.642
+    }
+   ],
+   "shown_to_model": true,
+   "question_arg": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?"
+  }
+ ],
+ "usage": {
+  "input": 2841,
+  "output": 182,
+  "total": 3023,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000357,
+ "latency_s": 23.06,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:19:11"
+}

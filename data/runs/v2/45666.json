@@ -1,0 +1,55 @@
+{
+ "run_id": "8195711eae2c",
+ "config": "v2",
+ "conversation_id": "conv-v2-45666",
+ "post_id": 45666,
+ "title": "Will Manifold exist in 2050?",
+ "probability": 0.854,
+ "rationale": "The prediction market for this question currently shows a probability of 0.8542. Given the platform's established niche and community-driven model, this probability reflects a reasonable expectation of its long-term survival.",
+ "evidence": [
+  "Manifold market probability: 0.8542"
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": 0.8542,
+   "status": "ok",
+   "confidence": 0.783,
+   "best_match": 1.0,
+   "n_sources": 1,
+   "gate": "ok",
+   "sources": [
+    {
+     "provider": "manifold",
+     "market_question": "Will Manifold market exist in 2050?",
+     "probability": 0.8542,
+     "match_score": 1.0,
+     "verdict": "Both questions ask if the same entity will exist in the same year."
+    }
+   ],
+   "rejected": [],
+   "shown_to_model": true,
+   "question_arg": "Will Manifold exist in 2050?"
+  }
+ ],
+ "usage": {
+  "input": 2578,
+  "output": 138,
+  "total": 2716,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000313,
+ "latency_s": 44.34,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": true,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T16:03:57"
+}

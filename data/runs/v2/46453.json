@@ -1,0 +1,45 @@
+{
+ "run_id": "f20bbcea42bc",
+ "config": "v2",
+ "conversation_id": "conv-v2-46453",
+ "post_id": 46453,
+ "title": "Will the US federal government enter a shutdown before February 1, 2027?",
+ "probability": 0.35,
+ "rationale": "The current political environment, characterized by a lame-duck session and significant disagreements over defense spending, creates a non-trivial risk of a government shutdown. However, historical precedent and the stated desire of appropriators to avoid a shutdown before the new Congress convenes suggest that a short-term extension is a more likely outcome than a full shutdown. Given the complexity of the negotiations and the potential for brinkmanship, a 35% probability reflects a cautious outlook on the likelihood of a lapse in appropriations occurring before the February 1, 2027 deadline.",
+ "evidence": [],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  },
+  {
+   "tool": "search_market_odds",
+   "prob": null,
+   "status": "no_market",
+   "confidence": 0.0,
+   "best_match": 0.0,
+   "n_sources": 0,
+   "gate": "no_match",
+   "sources": [],
+   "rejected": [],
+   "shown_to_model": false,
+   "question_arg": "Will the US federal government enter a shutdown before February 1, 2027?"
+  }
+ ],
+ "usage": {
+  "input": 3801,
+  "output": 199,
+  "total": 4000,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.00046,
+ "latency_s": 15.57,
+ "turns": 3,
+ "chat_calls": 3,
+ "violations": [],
+ "repaired": false,
+ "grounded": false,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:43:01"
+}

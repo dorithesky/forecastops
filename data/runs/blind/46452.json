@@ -1,0 +1,34 @@
+{
+ "run_id": "5bfc9569f432",
+ "config": "blind",
+ "conversation_id": "conv-blind-46452",
+ "post_id": 46452,
+ "title": "Will criminal or civil immigration charges be brought against Ilhan Omar before 2027?",
+ "probability": 0.65,
+ "rationale": "The existence of an active federal investigation, evidenced by the execution of a search warrant in October 2026, significantly increases the likelihood of formal charges being filed. Given the high-profile nature of the investigation and the remaining time before the end of 2026, there is a substantial probability that the government will proceed with either criminal or civil enforcement actions. While investigations do not always lead to charges, the recent escalation suggests a serious intent by authorities.",
+ "evidence": [
+  "The question description notes that federal immigration agents executed a search warrant at Omar's property in October 2026 and that an investigation is active."
+ ],
+ "tool_events": [
+  {
+   "tool": "get_question_details",
+   "status": "ok"
+  }
+ ],
+ "usage": {
+  "input": 1372,
+  "output": 177,
+  "total": 1549,
+  "thoughts": 0,
+  "cached": 0
+ },
+ "cost_usd": 0.000208,
+ "latency_s": 16.61,
+ "turns": 2,
+ "chat_calls": 2,
+ "violations": [],
+ "repaired": false,
+ "grounded": null,
+ "model": "gemini-3.1-flash-lite",
+ "finished_at": "2026-12-10T15:51:43"
+}
